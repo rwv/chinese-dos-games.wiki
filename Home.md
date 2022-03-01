@@ -454,7 +454,7 @@
 | <a href="https://dos.zczc.cz/games/富贵列车/">富贵列车</a> | 14.0MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/富甲天下/">富甲天下</a> | 1.7MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/富甲天下2/">富甲天下2</a> | 15.8MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| <a href="https://dos.zczc.cz/games/盖世龙王/">盖世龙王</a> | 999.5KiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| <a href="https://dos.zczc.cz/games/盖世龙王/">盖世龙王</a> | 999.5KiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/感官足球/">感官足球</a> | 650.4KiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/感官足球95/">感官足球95</a> | 19.7MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/橄榄球世界杯95/">橄榄球世界杯95</a> | 11.3MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
@@ -596,7 +596,7 @@
 | <a href="https://dos.zczc.cz/games/红楼梦之十二金钗/">红楼梦之十二金钗</a> | 390.9MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/红猫1/">红猫1</a> | 863.3KiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/红猫2/">红猫2</a> | 1.2MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| <a href="https://dos.zczc.cz/games/红色地狱纳粹悖论/">红色地狱纳粹悖论</a> | 23.3MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| <a href="https://dos.zczc.cz/games/红色地狱纳粹悖论/">红色地狱纳粹悖论</a> | 23.3MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/红色风暴/">红色风暴</a> | 415.0KiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/红色警戒/">红色警戒</a> | 50.5MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/红色男爵/">红色男爵</a> | 1.6MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
@@ -795,7 +795,7 @@
 | <a href="https://dos.zczc.cz/games/空军指挥官/">空军指挥官</a> | 400.0KiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/空战黑骑士/">空战黑骑士</a> | 5.4MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/空战艺术/">空战艺术</a> | 4.5MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| <a href="https://dos.zczc.cz/games/空中决斗/">空中决斗</a> | 6.8MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| <a href="https://dos.zczc.cz/games/空中决斗/">空中决斗</a> | 6.8MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/空中突击18/">空中突击18</a> | 1.3MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/空中巡逻/">空中巡逻</a> | 8.6MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/恐龙公园大亨/">恐龙公园大亨</a> | 1.4MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
@@ -999,7 +999,7 @@
 | <a href="https://dos.zczc.cz/games/魔幻霸主/">魔幻霸主</a> | 10.1MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/魔幻将军/">魔幻将军</a> | 10.8MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/魔界圣女传/">魔界圣女传</a> | 1.7MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
-| <a href="https://dos.zczc.cz/games/魔界召唤/">魔界召唤</a> | 2.4MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| <a href="https://dos.zczc.cz/games/魔界召唤/">魔界召唤</a> | 2.4MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/魔界之泉动乱魔都/">魔界之泉动乱魔都</a> | 7.0MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/魔界之泉灰石传奇/">魔界之泉灰石传奇</a> | 3.4MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/魔境传说/">魔境传说</a> | 1.2MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -1128,7 +1128,7 @@
 | <a href="https://dos.zczc.cz/games/忍者龙剑传1/">忍者龙剑传1</a> | 77.9KiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/忍者龙剑传2/">忍者龙剑传2</a> | 471.0KiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/忍者山洞人/">忍者山洞人</a> | 2.1MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| <a href="https://dos.zczc.cz/games/忍者神龟/">忍者神龟</a> | 708.9KiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| <a href="https://dos.zczc.cz/games/忍者神龟/">忍者神龟</a> | 708.9KiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/忍者神龟2曼哈顿之战/">忍者神龟2曼哈顿之战</a> | 2.0MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/忍者神龟3/">忍者神龟3</a> | 509.6KiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/忍者兔/">忍者兔</a> | 276.2KiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
@@ -1427,7 +1427,7 @@
 | <a href="https://dos.zczc.cz/games/万里长城边城奇侠/">万里长城边城奇侠</a> | 3.6MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/亡魂复仇/">亡魂复仇</a> | 1.3MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/王牌潜艇+资料片/">王牌潜艇+资料片</a> | 7.7MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
-| <a href="https://dos.zczc.cz/games/王位继承者/">王位继承者</a> | 2.5MiB | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| <a href="https://dos.zczc.cz/games/王位继承者/">王位继承者</a> | 2.5MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/王子传奇/">王子传奇</a> | 3.9MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/网络拉力赛/">网络拉力赛</a> | 4.2MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
 | <a href="https://dos.zczc.cz/games/网球训练/">网球训练</a> | 3.4MiB | ✔️ | ❌ | ❌ | ❌ | ✔️ |
